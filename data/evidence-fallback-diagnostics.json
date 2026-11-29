@@ -1,58 +1,57 @@
 {
-  "generatedAt": "2026-11-28T07:58:10.255Z",
+  "generatedAt": "2026-11-29T07:38:19.477Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2037,
+  "pendingSeo": 2033,
   "channelCounts": {
-    "pending": 610,
-    "wiki": 12,
-    "online": 1415
+    "pending": 622,
+    "wiki": 6,
+    "online": 1405
   },
   "fastClassCounts": {
-    "pending:pending": 610,
-    "wiki:pending": 12,
-    "online:pending": 1415
+    "pending:pending": 622,
+    "wiki:pending": 6,
+    "online:pending": 1405
   },
   "strategicCounts": {
-    "pending:0": 608,
+    "pending:0": 620,
     "wiki:0": 2,
     "online:2": 189,
-    "online:1": 1226,
-    "wiki:2": 1,
-    "wiki:1": 9,
+    "online:1": 1216,
+    "wiki:1": 4,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1372
+      "count": 1362
     },
     {
       "id": "itch-newest-web",
-      "count": 1361
+      "count": 1351
     },
     {
       "id": "itch-new-feed",
-      "count": 1319
+      "count": 1309
     },
     {
       "id": "trends-rising-7d",
-      "count": 530
+      "count": 540
     },
     {
       "id": "trends-rising-30d",
-      "count": 367
+      "count": 371
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 255
+      "count": 258
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 190
+      "count": 192
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 178
+      "count": 183
     },
     {
       "id": "itch-new-popular-web",
@@ -64,15 +63,15 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 115
+      "count": 117
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 105
+      "count": 106
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 83
+      "count": 84
     },
     {
       "id": "newgrounds-latest",
@@ -92,15 +91,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 17
+      "count": 16
     },
     {
       "id": "steam-new",
-      "count": 17
-    },
-    {
-      "id": "steam-popular-new",
-      "count": 15
+      "count": 16
     },
     {
       "id": "itch-featured-feed",
@@ -109,6 +104,10 @@
     {
       "id": "itch-featured",
       "count": 15
+    },
+    {
+      "id": "steam-popular-new",
+      "count": 9
     },
     {
       "id": "y8-new",
@@ -142,25 +141,6 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Brass Bones",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -203,6 +183,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "Brass Bones",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
