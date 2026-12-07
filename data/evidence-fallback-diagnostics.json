@@ -1,24 +1,25 @@
 {
-  "generatedAt": "2026-12-06T07:44:50.530Z",
+  "generatedAt": "2026-12-07T08:27:56.123Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2004,
+  "pendingSeo": 1999,
   "channelCounts": {
-    "pending": 638,
-    "wiki": 10,
-    "online": 1356
+    "pending": 639,
+    "wiki": 5,
+    "online": 1355
   },
   "fastClassCounts": {
-    "pending:pending": 638,
-    "wiki:pending": 10,
-    "online:pending": 1356
+    "pending:pending": 639,
+    "wiki:pending": 5,
+    "online:pending": 1355
   },
   "strategicCounts": {
-    "pending:0": 635,
+    "pending:0": 637,
     "wiki:0": 2,
-    "online:2": 191,
+    "online:2": 190,
     "online:1": 1165,
-    "wiki:1": 8,
-    "pending:1": 3
+    "wiki:2": 1,
+    "wiki:1": 2,
+    "pending:1": 2
   },
   "topSources": [
     {
@@ -35,19 +36,19 @@
     },
     {
       "id": "trends-rising-7d",
-      "count": 555
+      "count": 557
     },
     {
       "id": "trends-rising-30d",
-      "count": 387
+      "count": 390
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 265
+      "count": 267
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 198
+      "count": 201
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -55,11 +56,11 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 168
+      "count": 167
     },
     {
       "id": "itch-popular",
-      "count": 168
+      "count": 167
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -75,11 +76,11 @@
     },
     {
       "id": "newgrounds-latest",
-      "count": 31
+      "count": 30
     },
     {
       "id": "newgrounds-new",
-      "count": 31
+      "count": 30
     },
     {
       "id": "newgrounds-daily-top",
@@ -90,24 +91,24 @@
       "count": 27
     },
     {
-      "id": "itch-featured-feed",
-      "count": 17
-    },
-    {
-      "id": "itch-featured",
-      "count": 17
-    },
-    {
       "id": "steam-latest-indie",
-      "count": 16
+      "count": 17
     },
     {
       "id": "steam-new",
+      "count": 17
+    },
+    {
+      "id": "itch-featured-feed",
+      "count": 16
+    },
+    {
+      "id": "itch-featured",
       "count": 16
     },
     {
       "id": "steam-popular-new",
-      "count": 13
+      "count": 8
     },
     {
       "id": "y8-new",
@@ -183,24 +184,6 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
-      ]
-    },
-    {
-      "name": "The Wormchelor: A Dating Show for Worms",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 8,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-featured-feed",
-        "itch-featured"
       ]
     },
     {
@@ -1048,6 +1031,25 @@
     },
     {
       "name": "Fairy's Hero",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "My Ultimate \"SPRUNKI\"",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
