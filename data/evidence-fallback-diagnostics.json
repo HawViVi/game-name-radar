@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-08T10:59:50.963Z",
+  "generatedAt": "2026-12-09T11:36:53.055Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1998,
+  "pendingSeo": 1995,
   "channelCounts": {
     "pending": 641,
-    "wiki": 12,
-    "online": 1345
+    "wiki": 21,
+    "online": 1333
   },
   "fastClassCounts": {
     "pending:pending": 641,
-    "wiki:pending": 12,
-    "online:pending": 1345
+    "wiki:pending": 21,
+    "online:pending": 1333
   },
   "strategicCounts": {
     "pending:0": 639,
     "wiki:0": 2,
-    "online:2": 193,
-    "online:1": 1152,
-    "wiki:1": 10,
+    "online:2": 192,
+    "online:1": 1141,
+    "wiki:1": 19,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1298
+      "count": 1287
     },
     {
       "id": "itch-newest-web",
-      "count": 1288
+      "count": 1277
     },
     {
       "id": "itch-new-feed",
-      "count": 1245
+      "count": 1234
     },
     {
       "id": "trends-rising-7d",
-      "count": 559
+      "count": 560
     },
     {
       "id": "trends-rising-30d",
-      "count": 391
+      "count": 392
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 268
+      "count": 269
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 201
+      "count": 202
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -90,12 +90,16 @@
       "count": 27
     },
     {
+      "id": "steam-popular-new",
+      "count": 23
+    },
+    {
       "id": "steam-latest-indie",
-      "count": 16
+      "count": 17
     },
     {
       "id": "steam-new",
-      "count": 16
+      "count": 17
     },
     {
       "id": "itch-featured-feed",
@@ -106,24 +110,16 @@
       "count": 16
     },
     {
-      "id": "steam-popular-new",
-      "count": 15
-    },
-    {
       "id": "y8-new",
       "count": 6
     },
     {
       "id": "lagged-new",
-      "count": 4
+      "count": 3
     },
     {
       "id": "steam-top-wishlist",
       "count": 2
-    },
-    {
-      "id": "crazygames-new",
-      "count": 1
     }
   ],
   "samples": [
