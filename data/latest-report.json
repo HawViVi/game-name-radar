@@ -1,30 +1,30 @@
 {
-  "scannedAt": "2026-12-09T11:36:28.218Z",
+  "scannedAt": "2026-12-10T14:33:15.550Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 324,
+  "totalAdded": 310,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 36
+      "added": 35
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 13
+      "added": 28
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 36
+      "added": 35
     },
     {
       "ok": true,
@@ -38,7 +38,7 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 30
+      "added": 3
     },
     {
       "ok": true,
@@ -52,7 +52,7 @@
       "sourceId": "steam-latest-indie",
       "sourceName": "Steam 最新独立游戏",
       "total": 50,
-      "added": 49
+      "added": 50
     },
     {
       "ok": true,
@@ -79,15 +79,15 @@
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
-      "total": 141,
-      "added": 3
+      "total": 140,
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 50
+      "added": 52
     },
     {
       "ok": false,
@@ -100,46 +100,46 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 81,
-      "added": 6
+      "added": 4
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 6,
+      "added": 3
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
+      "total": 11,
+      "added": 4
+    },
+    {
+      "ok": true,
+      "sourceId": "trends-rising-7d-indie-game",
+      "sourceName": "Trends上涨 7天 · indie game",
+      "total": 15,
+      "added": 9
+    },
+    {
+      "ok": false,
+      "sourceId": "trends-rising-30d-indie-game",
+      "sourceName": "Trends上涨 30天 · indie game",
       "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     },
     {
       "ok": false,
-      "sourceId": "trends-rising-7d-indie-game",
-      "sourceName": "Trends上涨 7天 · indie game",
+      "sourceId": "trends-rising-7d-horror-game",
+      "sourceName": "Trends上涨 7天 · horror game",
       "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     },
     {
-      "ok": true,
-      "sourceId": "trends-rising-30d-indie-game",
-      "sourceName": "Trends上涨 30天 · indie game",
-      "total": 19,
-      "added": 8
-    },
-    {
-      "ok": true,
-      "sourceId": "trends-rising-7d-horror-game",
-      "sourceName": "Trends上涨 7天 · horror game",
-      "total": 12,
-      "added": 6
-    },
-    {
-      "ok": true,
+      "ok": false,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 10,
-      "added": 2
+      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     }
   ],
   "robloxDiscovery": {
@@ -162,14 +162,14 @@
       "weak": 0
     },
     "errors": [],
-    "generatedAt": "2026-12-09T11:36:28.218Z"
+    "generatedAt": "2026-12-10T14:33:15.550Z"
   },
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 318,
+  "fastPassedCount": 320,
   "fastWatchCount": 277,
-  "fastRejectedCount": 410,
+  "fastRejectedCount": 415,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
@@ -181,9 +181,9 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 774,
-  "trendEligibleCount": 250,
-  "trendPendingCount": 250,
+  "seoPassedCount": 781,
+  "trendEligibleCount": 252,
+  "trendPendingCount": 252,
   "trendValidatedCount": 382,
   "risingCount": 1,
   "globalRisingCount": 0,
@@ -191,9 +191,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 1,
-    "watch": 561,
+    "watch": 563,
     "reject": 0,
-    "pending": 2438,
+    "pending": 2436,
     "error": 0
   },
   "trendProvider": "serpapi",
@@ -205,7 +205,7 @@
     "enabled": true,
     "month": "2026-12",
     "monthUsed": 245,
-    "day": "2026-12-09",
+    "day": "2026-12-10",
     "dayUsed": 0,
     "monthlyLimit": 245,
     "dailyLimit": 245,
@@ -213,7 +213,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-09T11:36:26.869Z",
+    "checkedAt": "2026-12-10T14:33:14.196Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -233,24 +233,24 @@
   "seoProviderCounts": {
     "serper+autocomplete": 524,
     "duckduckgo+autocomplete": 95,
-    "evidence-fallback": 394
+    "evidence-fallback": 403
   },
   "serperConfigured": true,
   "serperUsage": {
     "enabled": true,
     "totalUsed": 1548,
-    "day": "2026-12-09",
+    "day": "2026-12-10",
     "dayUsed": 0,
     "totalLimit": 2450,
     "dailyLimit": 2450,
-    "updatedAt": "2026-12-09T11:36:52.453Z",
+    "updatedAt": "2026-12-10T14:33:41.144Z",
     "lastError": "Not enough credits"
   },
   "googleCseConfiguredSlots": 0,
   "googleCseUsage": {
     "enabled": false,
     "configuredSlots": 0,
-    "day": "2026-12-09",
+    "day": "2026-12-10",
     "totalDayUsed": 0,
     "totalDailyLimit": 0,
     "slots": {},
@@ -262,8 +262,8 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1845,
-    "wiki": 414,
+    "online": 1838,
+    "wiki": 421,
     "pending": 741
   },
   "wikiPrelaunchModelVersion": 2,
@@ -271,18 +271,18 @@
     "priority": 0,
     "prepare": 2,
     "watch": 12,
-    "weak": 400
+    "weak": 407
   },
   "todayReview": {
     "modelVersion": 2,
-    "selectedCount": 5,
-    "candidateCount": 256,
+    "selectedCount": 6,
+    "candidateCount": 259,
     "laneCounts": {
       "confirmed-acceleration": 2,
-      "fresh-platform-growth": 3,
+      "fresh-platform-growth": 4,
       "roblox-growth": 0
     },
-    "generatedAt": "2026-12-09T11:36:57.502Z"
+    "generatedAt": "2026-12-10T14:33:46.035Z"
   },
   "serperVerification": {
     "rushMode": true,
@@ -305,37 +305,39 @@
     "errors": 0,
     "quotaStopped": true,
     "verifiedNames": [],
-    "ranAt": "2026-12-09T11:36:52.698Z"
+    "ranAt": "2026-12-10T14:33:41.373Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 1995,
-    "eligibleCount": 7,
-    "queueSize": 7,
-    "verified": 7,
+    "pendingCount": 1988,
+    "eligibleCount": 9,
+    "queueSize": 9,
+    "verified": 9,
     "channelVerified": {
-      "online": 1,
-      "wiki": 6,
+      "online": 2,
+      "wiki": 7,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 2,
+      "pass": 3,
       "watch": 0,
-      "weak": 5,
+      "weak": 6,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Toys Cleaning ASMR",
-      "street league football",
-      "Guns of Eschaton",
-      "Fart Together",
-      "Unharvest",
-      "TROLLHEIM: GNOMES",
-      "Muri: Wildwoods"
+      "ASMR Christmas Makeover",
+      "Tablanette",
+      "Drunken Goddess Reflux",
+      "Don't Fret",
+      "Barnburners",
+      "Rule of Iron: Dark Age",
+      "Elements Destiny",
+      "Something is Wrong with the Library",
+      "Blood of Rome"
     ],
-    "ranAt": "2026-12-09T11:36:53.620Z"
+    "ranAt": "2026-12-10T14:33:42.234Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -357,10 +359,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-09T11:36:55.165Z"
+    "ranAt": "2026-12-10T14:33:43.732Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-09T11:36:55.341Z",
+    "checkedAt": "2026-12-10T14:33:43.933Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 1,
     "workingKeys": 1,
@@ -397,7 +399,7 @@
         "planSearchesLeft": 250,
         "totalSearchesLeft": 250,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-09T11:36:55.341Z",
+        "checkedAt": "2026-12-10T14:33:43.932Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -467,13 +469,13 @@
       "pending": 0
     },
     "pendingByTier": {
-      "strong": 204,
+      "strong": 207,
       "secondary": 163,
-      "strategic": 70
+      "strategic": 75
     },
     "pendingByChannel": {
-      "online": 340,
-      "wiki": 97
+      "online": 342,
+      "wiki": 103
     },
     "verifiedNames": [],
     "caps": {
@@ -497,7 +499,7 @@
         "quotaStopped": false
       }
     },
-    "ranAt": "2026-12-09T11:36:56.145Z"
+    "ranAt": "2026-12-10T14:33:44.720Z"
   },
   "serpApiConfiguredSlots": 1,
   "serpApiPoolUsage": {
@@ -505,7 +507,7 @@
     "configuredSlots": 1,
     "month": "2026-12",
     "monthUsed": 245,
-    "day": "2026-12-09",
+    "day": "2026-12-10",
     "dayUsed": 0,
     "monthlyLimit": 245,
     "dailyLimit": 245,
@@ -519,7 +521,7 @@
         "updatedAt": "2026-12-01T16:40:42.374Z"
       }
     },
-    "updatedAt": "2026-12-09T11:36:56.196Z"
+    "updatedAt": "2026-12-10T14:33:44.771Z"
   },
   "searchApiConfigured": false,
   "searchApiTrendsUsage": {
@@ -552,16 +554,16 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 340,
-      "wiki": 97
+      "online": 342,
+      "wiki": 103
     },
     "pendingByTier": {
-      "strong": 204,
+      "strong": 207,
       "secondary": 163,
-      "strategic": 70
+      "strategic": 75
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-09T11:36:56.902Z"
+    "ranAt": "2026-12-10T14:33:45.467Z"
   }
 }
