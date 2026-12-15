@@ -1,45 +1,46 @@
 {
-  "generatedAt": "2026-12-14T14:23:48.435Z",
+  "generatedAt": "2026-12-15T19:37:54.035Z",
   "totalCandidates": 3000,
   "pendingSeo": 1959,
   "channelCounts": {
-    "pending": 686,
-    "wiki": 5,
-    "online": 1268
+    "pending": 690,
+    "wiki": 13,
+    "online": 1256
   },
   "fastClassCounts": {
-    "pending:pending": 686,
-    "wiki:pending": 5,
-    "online:pending": 1268
+    "pending:pending": 690,
+    "wiki:pending": 13,
+    "online:pending": 1256
   },
   "strategicCounts": {
-    "pending:0": 684,
+    "pending:0": 686,
     "wiki:0": 3,
+    "wiki:1": 9,
     "online:2": 191,
-    "online:1": 1077,
-    "wiki:1": 2,
-    "pending:1": 2
+    "online:1": 1065,
+    "wiki:2": 1,
+    "pending:1": 4
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1223
+      "count": 1211
     },
     {
       "id": "itch-newest-web",
-      "count": 1213
+      "count": 1201
     },
     {
       "id": "itch-new-feed",
-      "count": 1170
+      "count": 1158
     },
     {
       "id": "trends-rising-7d",
-      "count": 606
+      "count": 610
     },
     {
       "id": "trends-rising-30d",
-      "count": 409
+      "count": 412
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -47,7 +48,7 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 224
+      "count": 228
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -63,7 +64,7 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 130
+      "count": 133
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -91,23 +92,23 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 17
+      "count": 19
     },
     {
       "id": "steam-new",
-      "count": 17
+      "count": 19
     },
     {
       "id": "itch-featured-feed",
-      "count": 16
+      "count": 18
     },
     {
       "id": "itch-featured",
-      "count": 16
+      "count": 18
     },
     {
       "id": "steam-popular-new",
-      "count": 7
+      "count": 14
     },
     {
       "id": "y8-new",
