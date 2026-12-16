@@ -1,46 +1,45 @@
 {
-  "generatedAt": "2026-12-15T19:37:54.035Z",
+  "generatedAt": "2026-12-16T11:47:41.740Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1959,
+  "pendingSeo": 1956,
   "channelCounts": {
-    "pending": 690,
-    "wiki": 13,
-    "online": 1256
+    "pending": 693,
+    "wiki": 11,
+    "online": 1252
   },
   "fastClassCounts": {
-    "pending:pending": 690,
-    "wiki:pending": 13,
-    "online:pending": 1256
+    "pending:pending": 693,
+    "wiki:pending": 11,
+    "online:pending": 1252
   },
   "strategicCounts": {
-    "pending:0": 686,
+    "pending:0": 689,
     "wiki:0": 3,
-    "wiki:1": 9,
-    "online:2": 191,
-    "online:1": 1065,
-    "wiki:2": 1,
+    "online:2": 192,
+    "online:1": 1060,
+    "wiki:1": 8,
     "pending:1": 4
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1211
+      "count": 1206
     },
     {
       "id": "itch-newest-web",
-      "count": 1201
+      "count": 1196
     },
     {
       "id": "itch-new-feed",
-      "count": 1158
+      "count": 1153
     },
     {
       "id": "trends-rising-7d",
-      "count": 610
+      "count": 612
     },
     {
       "id": "trends-rising-30d",
-      "count": 412
+      "count": 413
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -48,23 +47,23 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 228
+      "count": 229
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 207
+      "count": 206
     },
     {
       "id": "itch-new-popular-web",
-      "count": 168
+      "count": 169
     },
     {
       "id": "itch-popular",
-      "count": 168
+      "count": 169
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 133
+      "count": 134
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -84,19 +83,11 @@
     },
     {
       "id": "newgrounds-daily-top",
-      "count": 27
+      "count": 28
     },
     {
       "id": "newgrounds-top",
-      "count": 27
-    },
-    {
-      "id": "steam-latest-indie",
-      "count": 19
-    },
-    {
-      "id": "steam-new",
-      "count": 19
+      "count": 28
     },
     {
       "id": "itch-featured-feed",
@@ -107,8 +98,16 @@
       "count": 18
     },
     {
+      "id": "steam-latest-indie",
+      "count": 17
+    },
+    {
+      "id": "steam-new",
+      "count": 17
+    },
+    {
       "id": "steam-popular-new",
-      "count": 14
+      "count": 13
     },
     {
       "id": "y8-new",
@@ -124,6 +123,24 @@
     }
   ],
   "samples": [
+    {
+      "name": "THE HIGH HOUSE",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "newgrounds-daily-top",
+        "newgrounds-top"
+      ]
+    },
     {
       "name": "Internet Cafe 98",
       "channel": "online",
@@ -1031,25 +1048,6 @@
     },
     {
       "name": "Fairy's Hero",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "My Ultimate \"SPRUNKI\"",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
