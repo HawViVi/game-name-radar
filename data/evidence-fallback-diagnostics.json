@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-20T05:13:58.378Z",
+  "generatedAt": "2026-12-21T05:50:36.451Z",
   "totalCandidates": 3000,
   "pendingSeo": 1940,
   "channelCounts": {
-    "pending": 703,
-    "wiki": 6,
-    "online": 1231
+    "pending": 708,
+    "wiki": 7,
+    "online": 1225
   },
   "fastClassCounts": {
-    "pending:pending": 703,
-    "wiki:pending": 6,
-    "online:pending": 1231
+    "pending:pending": 708,
+    "wiki:pending": 7,
+    "online:pending": 1225
   },
   "strategicCounts": {
-    "pending:0": 701,
+    "pending:0": 706,
     "wiki:0": 4,
-    "online:2": 191,
-    "online:1": 1040,
-    "wiki:1": 2,
+    "online:2": 192,
+    "online:1": 1033,
+    "wiki:1": 3,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1187
+      "count": 1180
     },
     {
       "id": "itch-newest-web",
-      "count": 1176
+      "count": 1169
     },
     {
       "id": "itch-new-feed",
-      "count": 1134
+      "count": 1127
     },
     {
       "id": "trends-rising-7d",
-      "count": 622
+      "count": 627
     },
     {
       "id": "trends-rising-30d",
-      "count": 418
+      "count": 421
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 290
+      "count": 291
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 233
+      "count": 234
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -63,15 +63,15 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 134
+      "count": 135
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 121
+      "count": 124
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 90
+      "count": 92
     },
     {
       "id": "newgrounds-latest",
@@ -107,11 +107,11 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 7
+      "count": 8
     },
     {
       "id": "y8-new",
-      "count": 5
+      "count": 6
     },
     {
       "id": "steam-top-wishlist",
@@ -119,7 +119,7 @@
     },
     {
       "id": "lagged-new",
-      "count": 2
+      "count": 3
     }
   ],
   "samples": [
