@@ -1,77 +1,77 @@
 {
-  "generatedAt": "2026-12-23T06:11:20.824Z",
+  "generatedAt": "2026-12-24T06:18:10.020Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1936,
+  "pendingSeo": 1935,
   "channelCounts": {
-    "pending": 725,
-    "wiki": 5,
-    "online": 1206
+    "pending": 733,
+    "online": 1197,
+    "wiki": 5
   },
   "fastClassCounts": {
-    "pending:pending": 725,
-    "wiki:pending": 5,
-    "online:pending": 1206
+    "pending:pending": 733,
+    "online:pending": 1197,
+    "wiki:pending": 5
   },
   "strategicCounts": {
-    "pending:0": 722,
+    "pending:0": 730,
+    "online:1": 1004,
     "wiki:0": 4,
-    "online:2": 192,
-    "online:1": 1014,
+    "online:2": 193,
     "wiki:1": 1,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1162
-    },
-    {
-      "id": "itch-newest-web",
       "count": 1151
     },
     {
+      "id": "itch-newest-web",
+      "count": 1140
+    },
+    {
       "id": "itch-new-feed",
-      "count": 1109
+      "count": 1098
     },
     {
       "id": "trends-rising-7d",
-      "count": 641
+      "count": 650
     },
     {
       "id": "trends-rising-30d",
-      "count": 427
+      "count": 432
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 297
+      "count": 304
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 236
+      "count": 237
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 214
+      "count": 217
     },
     {
       "id": "itch-new-popular-web",
-      "count": 168
+      "count": 169
     },
     {
       "id": "itch-popular",
-      "count": 168
+      "count": 169
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 135
+      "count": 136
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 130
+      "count": 131
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 93
+      "count": 94
     },
     {
       "id": "newgrounds-latest",
@@ -111,7 +111,7 @@
     },
     {
       "id": "y8-new",
-      "count": 5
+      "count": 6
     },
     {
       "id": "steam-top-wishlist",
@@ -119,10 +119,10 @@
     },
     {
       "id": "lagged-new",
-      "count": 2
+      "count": 3
     },
     {
-      "id": "crazygames-new",
+      "id": "poki-new",
       "count": 1
     }
   ],
@@ -302,6 +302,25 @@
     },
     {
       "name": "Infinigon",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "UNCLAIMED",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
@@ -1034,25 +1053,6 @@
     },
     {
       "name": "Fairy's Hero",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "My Ultimate \"SPRUNKI\"",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
