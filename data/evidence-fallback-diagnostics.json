@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-24T06:18:10.020Z",
+  "generatedAt": "2026-12-25T06:19:43.132Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1935,
+  "pendingSeo": 1933,
   "channelCounts": {
-    "pending": 733,
-    "online": 1197,
-    "wiki": 5
+    "pending": 742,
+    "wiki": 5,
+    "online": 1186
   },
   "fastClassCounts": {
-    "pending:pending": 733,
-    "online:pending": 1197,
-    "wiki:pending": 5
+    "pending:pending": 742,
+    "wiki:pending": 5,
+    "online:pending": 1186
   },
   "strategicCounts": {
-    "pending:0": 730,
-    "online:1": 1004,
+    "pending:0": 739,
     "wiki:0": 4,
-    "online:2": 193,
+    "online:2": 192,
+    "online:1": 994,
     "wiki:1": 1,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1151
+      "count": 1142
     },
     {
       "id": "itch-newest-web",
-      "count": 1140
+      "count": 1131
     },
     {
       "id": "itch-new-feed",
-      "count": 1098
+      "count": 1089
     },
     {
       "id": "trends-rising-7d",
-      "count": 650
+      "count": 657
     },
     {
       "id": "trends-rising-30d",
-      "count": 432
+      "count": 437
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 304
+      "count": 307
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 237
+      "count": 238
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 217
+      "count": 220
     },
     {
       "id": "itch-new-popular-web",
@@ -67,11 +67,11 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 131
+      "count": 134
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 94
+      "count": 96
     },
     {
       "id": "newgrounds-latest",
@@ -111,7 +111,7 @@
     },
     {
       "id": "y8-new",
-      "count": 6
+      "count": 5
     },
     {
       "id": "steam-top-wishlist",
@@ -119,11 +119,7 @@
     },
     {
       "id": "lagged-new",
-      "count": 3
-    },
-    {
-      "id": "poki-new",
-      "count": 1
+      "count": 2
     }
   ],
   "samples": [
