@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-12-30T06:43:51.647Z",
+  "generatedAt": "2026-12-31T06:40:53.847Z",
   "totalCandidates": 3000,
   "pendingSeo": 1927,
   "channelCounts": {
-    "pending": 761,
+    "pending": 770,
     "wiki": 5,
-    "online": 1161
+    "online": 1152
   },
   "fastClassCounts": {
-    "pending:pending": 761,
+    "pending:pending": 770,
     "wiki:pending": 5,
-    "online:pending": 1161
+    "online:pending": 1152
   },
   "strategicCounts": {
-    "pending:0": 759,
+    "pending:0": 768,
     "wiki:0": 4,
-    "online:2": 192,
-    "online:1": 969,
+    "online:2": 193,
+    "online:1": 959,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1117
+      "count": 1108
     },
     {
       "id": "itch-newest-web",
-      "count": 1106
+      "count": 1097
     },
     {
       "id": "itch-new-feed",
-      "count": 1064
+      "count": 1055
     },
     {
       "id": "trends-rising-7d",
-      "count": 676
+      "count": 682
     },
     {
       "id": "trends-rising-30d",
-      "count": 448
+      "count": 453
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -47,23 +47,23 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 242
+      "count": 244
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 225
+      "count": 227
     },
     {
       "id": "itch-new-popular-web",
-      "count": 169
+      "count": 170
     },
     {
       "id": "itch-popular",
-      "count": 169
+      "count": 170
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 143
+      "count": 147
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -71,7 +71,7 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 100
+      "count": 103
     },
     {
       "id": "newgrounds-latest",
@@ -123,6 +123,26 @@
     }
   ],
   "samples": [
+    {
+      "name": "CRACK",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 6,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "steam-popular-new",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
     {
       "name": "Internet Cafe 98",
       "channel": "online",
@@ -1030,25 +1050,6 @@
     },
     {
       "name": "Threads of Tomot",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Fairy's Hero",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
