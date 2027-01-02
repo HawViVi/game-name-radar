@@ -1,16 +1,16 @@
 {
-  "scannedAt": "2027-01-01T07:07:41.794Z",
+  "scannedAt": "2027-01-02T06:39:10.913Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 300,
+  "totalAdded": 303,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 35
+      "added": 36
     },
     {
       "ok": true,
@@ -38,28 +38,28 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 5
+      "added": 6
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 43
+      "added": 41
     },
     {
       "ok": true,
       "sourceId": "steam-latest-indie",
       "sourceName": "Steam 最新独立游戏",
       "total": 50,
-      "added": 48
+      "added": 50
     },
     {
       "ok": true,
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 4
+      "added": 5
     },
     {
       "ok": true,
@@ -87,7 +87,7 @@
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 48
+      "added": 49
     },
     {
       "ok": false,
@@ -99,15 +99,15 @@
       "ok": true,
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
-      "total": 82,
+      "total": 81,
       "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 12,
-      "added": 4
+      "total": 15,
+      "added": 9
     },
     {
       "ok": true,
@@ -121,28 +121,28 @@
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
       "total": 6,
-      "added": 5
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 17,
-      "added": 9
+      "total": 15,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 17,
-      "added": 7
+      "total": 16,
+      "added": 8
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
       "total": 14,
-      "added": 5
+      "added": 6
     }
   ],
   "robloxDiscovery": {
@@ -165,58 +165,58 @@
       "weak": 0
     },
     "errors": [],
-    "generatedAt": "2027-01-01T07:07:41.795Z"
+    "generatedAt": "2027-01-02T06:39:10.913Z"
   },
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 341,
+  "fastPassedCount": 338,
   "fastWatchCount": 276,
   "fastRejectedCount": 456,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
   "youtubeErrors": 0,
-  "trendsVerified": 244,
-  "trendErrors": 1,
+  "trendsVerified": 0,
+  "trendErrors": 0,
   "trendBatchRan": true,
   "trendQueueSize": 0,
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 842,
-  "trendEligibleCount": 271,
-  "trendPendingCount": 271,
-  "trendValidatedCount": 409,
+  "seoPassedCount": 839,
+  "trendEligibleCount": 268,
+  "trendPendingCount": 60,
+  "trendValidatedCount": 406,
   "risingCount": 4,
   "globalRisingCount": 0,
   "recommendationCounts": {
     "independent": 0,
     "test-now": 0,
     "page": 0,
-    "watch": 580,
-    "reject": 3,
-    "pending": 2417,
+    "watch": 582,
+    "reject": 0,
+    "pending": 2418,
     "error": 0
   },
   "trendProvider": "serpapi",
   "trendProviderCounts": {
-    "serpapi": 409
+    "serpapi": 406
   },
   "serpApiConfigured": true,
   "serpApiUsage": {
     "enabled": true,
     "month": "2027-01",
     "monthUsed": 245,
-    "day": "2027-01-01",
-    "dayUsed": 245,
+    "day": "2027-01-02",
+    "dayUsed": 0,
     "monthlyLimit": 245,
     "dailyLimit": 245,
     "updatedAt": "2027-01-01T07:18:49.353Z"
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2027-01-01T07:07:40.519Z",
+    "checkedAt": "2027-01-02T06:39:09.667Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -234,26 +234,26 @@
   },
   "seoProvider": "serper-google-search",
   "seoProviderCounts": {
+    "evidence-fallback": 454,
     "serper+autocomplete": 524,
-    "duckduckgo+autocomplete": 95,
-    "evidence-fallback": 455
+    "duckduckgo+autocomplete": 95
   },
   "serperConfigured": true,
   "serperUsage": {
     "enabled": true,
     "totalUsed": 1548,
-    "day": "2027-01-01",
+    "day": "2027-01-02",
     "dayUsed": 0,
     "totalLimit": 2450,
     "dailyLimit": 2450,
-    "updatedAt": "2027-01-01T07:08:06.393Z",
+    "updatedAt": "2027-01-02T06:39:37.625Z",
     "lastError": "Not enough credits"
   },
   "googleCseConfiguredSlots": 0,
   "googleCseUsage": {
     "enabled": false,
     "configuredSlots": 0,
-    "day": "2027-01-01",
+    "day": "2027-01-02",
     "totalDayUsed": 0,
     "totalDailyLimit": 0,
     "slots": {},
@@ -265,27 +265,27 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1677,
-    "wiki": 449,
-    "pending": 874
+    "online": 1670,
+    "wiki": 450,
+    "pending": 880
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 2,
     "watch": 14,
-    "weak": 433
+    "weak": 434
   },
   "todayReview": {
     "modelVersion": 2,
     "selectedCount": 5,
-    "candidateCount": 285,
+    "candidateCount": 291,
     "laneCounts": {
-      "confirmed-acceleration": 5,
-      "fresh-platform-growth": 0,
+      "confirmed-acceleration": 4,
+      "fresh-platform-growth": 1,
       "roblox-growth": 0
     },
-    "generatedAt": "2027-01-01T07:18:53.507Z"
+    "generatedAt": "2027-01-02T06:39:42.396Z"
   },
   "serperVerification": {
     "rushMode": true,
@@ -308,29 +308,32 @@
     "errors": 0,
     "quotaStopped": true,
     "verifiedNames": [],
-    "ranAt": "2027-01-01T07:08:06.619Z"
+    "ranAt": "2027-01-02T06:39:37.844Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 1927,
-    "eligibleCount": 0,
-    "queueSize": 0,
-    "verified": 0,
+    "pendingCount": 1930,
+    "eligibleCount": 2,
+    "queueSize": 2,
+    "verified": 2,
     "channelVerified": {
-      "online": 0,
+      "online": 2,
       "wiki": 0,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 0,
+      "pass": 2,
       "watch": 0,
       "weak": 0,
       "reject": 0,
       "pending": 0
     },
-    "verifiedNames": [],
-    "ranAt": "2027-01-01T07:08:07.471Z"
+    "verifiedNames": [
+      "Slice That Fish!",
+      "Celebrity New Year World Tour"
+    ],
+    "ranAt": "2027-01-02T06:39:38.695Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -352,16 +355,16 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2027-01-01T07:08:08.927Z"
+    "ranAt": "2027-01-02T06:39:40.167Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2027-01-01T07:08:09.132Z",
+    "checkedAt": "2027-01-02T06:39:40.354Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 1,
     "workingKeys": 1,
     "uniqueAccountCount": 1,
     "duplicateKeyGroups": [],
-    "totalIndependentSearchesLeft": 250,
+    "totalIndependentSearchesLeft": 6,
     "accounts": [
       {
         "accountFingerprint": "c5b3eac27a7b",
@@ -370,8 +373,8 @@
         ],
         "planName": "Free Plan",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 0,
-        "totalSearchesLeft": 250,
+        "thisMonthUsage": 244,
+        "totalSearchesLeft": 6,
         "renewalDate": "2027-01-08"
       }
     ],
@@ -388,11 +391,11 @@
         "planMonthlyPrice": 0,
         "renewalDate": "2027-01-08",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 0,
-        "planSearchesLeft": 250,
-        "totalSearchesLeft": 250,
+        "thisMonthUsage": 244,
+        "planSearchesLeft": 6,
+        "totalSearchesLeft": 6,
         "rateLimitPerHour": 250,
-        "checkedAt": "2027-01-01T07:08:09.132Z",
+        "checkedAt": "2027-01-02T06:39:40.354Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -428,7 +431,7 @@
   },
   "channelOpportunityCounts": {
     "online": {
-      "validated": 361,
+      "validated": 358,
       "rising": 3,
       "recommended": 0
     },
@@ -446,276 +449,31 @@
   "serpApiQuotaFill": {
     "enabled": true,
     "configuredSlots": 1,
-    "remainingAtStart": 245,
-    "queueSize": 458,
-    "verified": 244,
-    "errors": 1,
-    "quotaStopped": true,
+    "remainingAtStart": 0,
+    "queueSize": 0,
+    "verified": 0,
+    "errors": 0,
+    "quotaStopped": false,
     "tierCounts": {
-      "strong": 222,
-      "secondary": 22,
+      "strong": 0,
+      "secondary": 0,
       "strategic": 0
     },
     "channelVerified": {
-      "online": 218,
-      "wiki": 26,
+      "online": 0,
+      "wiki": 0,
       "pending": 0
     },
     "pendingByTier": {
-      "strong": 0,
+      "strong": 6,
       "secondary": 142,
       "strategic": 71
     },
     "pendingByChannel": {
-      "online": 137,
+      "online": 143,
       "wiki": 76
     },
-    "verifiedNames": [
-      "Word Solitaire",
-      "My Army Base",
-      "Obby: +1 Digging Power per Click",
-      "Survive-ish",
-      "ASMR Halloween Makeover",
-      "Obby Climb and Jump Tower",
-      "Color Clash",
-      "Sprunki(?)",
-      "Deep Drill Run",
-      "Noob vs Pro : Drift Tag",
-      "Obby Rainbow Parkour Two Player",
-      "Obby Keyboard Escape",
-      "SWAT: Squad Tactics",
-      "Coloring: Mosaic by Symbols",
-      "RACE: Rocket Arena Car Extreme",
-      "Break The Noob Completely!",
-      "granule",
-      "Obby: +1 Laser to Break Walls",
-      "the last elevator",
-      "Endacopia",
-      "Trauma lab",
-      "BLOCK RUSH",
-      "Ragdoll sandbox",
-      "every last grain",
-      "interact with me",
-      "how hungry...",
-      "Fruit Merge",
-      "Drunken Goddess Reflux",
-      "suzy says",
-      "i can smell you from here",
-      "Terrible Lizards",
-      "Cars vs Zombies",
-      "Silver Pines",
-      "prism rules",
-      "Plinko RNG",
-      "Tenebris Somnia",
-      "Toys Cleaning ASMR",
-      "Girl Dream House DIY Fun",
-      "Obby: Epic SkatePark",
-      "Brainrot Chase Hide N Seek",
-      "Woolloop: Color Puzzle",
-      "Toca Coloring Book",
-      "Lucy Makeup and Dress Up",
-      "Card Clash Battle Arena",
-      "Tablanette",
-      "Hidden Objects : The Holiday Heist",
-      "Super Slime: Black Hole",
-      "Rainbow's Doctor",
-      "Haaland Coloring Book",
-      "Echollow",
-      "Island Siege",
-      "ASMR Christmas Makeover",
-      "Vesper Survival Mod",
-      "Shift At Midnight",
-      "Arrow Escape Turbo",
-      "Bike Hill 3D",
-      "Expand io",
-      "Verity Block Survival",
-      "Dressmaker",
-      "Street Fist",
-      "Yenemy",
-      "Cozy Sort: Theme Collect",
-      "Super Dev Quest",
-      "My Castle: Merge & Story",
-      "Season Shift",
-      "THE HIGH HOUSE",
-      "Yes, Comrade.",
-      "Troll the King",
-      "Critter Beat 3D",
-      "Escape the Giant Cat",
-      "Color Mosaic",
-      "Phantom Blade Zero",
-      "Riddle House",
-      "K-Pop Hunters Christmas Party",
-      "Shinobi Chronicles",
-      "Wheee",
-      "Escape from Vlogger: Runaway",
-      "Arrows Out",
-      "Candy Farm",
-      "Skyway Drift",
-      "Can You Land?",
-      "Merge Zodiac",
-      "Brush Cat Challenge",
-      "+1 Speed - Monkey Parkour Obby",
-      "Splinter Kick",
-      "Loot Hole",
-      "Wild Horse Simulator Racing Games",
-      "Jelly Funny Celebrity",
-      "Gingerbread Girl: Christmas Party",
-      "Space Survivors: Bug Swarm",
-      "Pool Blast: Merge Balls",
-      "Hole.io",
-      "Geometry Overlap",
-      "Falafel Master",
-      "Fall Boys Coloring Book",
-      "Airplane Manager",
-      "Bolt Sort",
-      "Toca: Hidden Stars",
-      "Royal Defense",
-      "Offroad Crash Climber 4X4",
-      "Mystery Dumpling Squishy Slime",
-      "Farm vs Zombies",
-      "Ellies Thanksgiving Feast Party",
-      "Funny Gummy Characters",
-      "Where Are the Puffies?",
-      "Anime Girl High School Simulator",
-      "Only Up: Parkour In Apocalypse",
-      "Mother Simulator Husband Wife Games",
-      "Mine Blade Online KitPvP",
-      "Cute Farm Match Puzzle",
-      "Tile Family: Match Puzzle",
-      "Sniper For Brainrot",
-      "Spin to Wind",
-      "Airbiker",
-      "2048 Decks",
-      "Ram Rush",
-      "Ninja on the Run",
-      "PrismRoll 3D",
-      "Deep Dish Dungeon",
-      "My Army Getting Stronger",
-      "Endless Sky Adventure",
-      "sidequest",
-      "Pieces of Escape",
-      "STAR WARS Zero Company™",
-      "Twisted Tower",
-      "Peppa Pig's: Halloween Party",
-      "Mystery Mansion Lost in the No Spotlight Rooms",
-      "Brick by Brick",
-      "Rift Fighter",
-      "Escape the Temple of Kukulkan",
-      "Color Screw - Rescue Puzzle",
-      "Food: Run and Battle",
-      "Queen's Domain",
-      "Fields of Mistria",
-      "Thousand Suns",
-      "Cake Ready",
-      "Christmas Village Rescue",
-      "Voxplode: Destruction Sim",
-      "Salvage & Sons",
-      "Fight Club Simulator",
-      "Dino Mosaic: Build an Era",
-      "Haaaland Arrow Shooter",
-      "Giggleland",
-      "street league football",
-      "Flow Connect",
-      "Perfectly Cut Whiplash!",
-      "Paint or Seek",
-      "over the hill",
-      "Dress Up 3D",
-      "Putt Park",
-      "Zombie Merge",
-      "Theme Word Search",
-      "Bike Obby Draw Pencil",
-      "DIY Interior Consultant",
-      "Iron Bastion",
-      "Army Simulator: Build and Defend",
-      "machine party",
-      "Ludo King",
-      "Devourer.io",
-      "Starforge",
-      "GridLock",
-      "Red Mahjong",
-      "CHAOS ARENA",
-      "Prism Survivor",
-      "Moonfall",
-      "Ghost rush!",
-      "Garage Tycoon",
-      "Battleship",
-      "Splash Rivals",
-      "orbit-hop",
-      "Cupcake Sort & Serve",
-      "Magnet Shift",
-      "Homicidy",
-      "SweatyPanzer",
-      "metroidvania",
-      "Little Big Space Clicker",
-      "TNT Sandbox",
-      "Futuristic Cars vs Trains",
-      "Happy Orange Glass",
-      "Eggcavation",
-      "The Shadow Marksman: Master of Kunai",
-      "Numicolor",
-      "Astraeus: Anomalies",
-      "〔Something〕",
-      "Dynamite Coast",
-      "COLISEUM CONQUEST",
-      "Vengeance of the Evermore Assassins",
-      "picobalt",
-      "Moon Sweepers",
-      "Cleanup Crew",
-      "FISH GAME.",
-      "Arrow Puzzle",
-      "dear passengers",
-      "Ball Sort",
-      "Craft Magic World Escape",
-      "+1 Speed Keyboard Lucky Escape",
-      "Block Puzzle",
-      "Gun Merge: Mr. Bullet",
-      "Scawy Game",
-      "Booster Pack Heroes",
-      "Pinpoint Globe",
-      "Merge Champions",
-      "Barah Gashta",
-      "NEON DODGER",
-      "Tenfold",
-      "Planet Merge",
-      "Cricket Smash 3D",
-      "Snake Rush 3D",
-      "Escape From Friend's House",
-      "Space Miner",
-      "Turbo Trail",
-      "Stickman Hook",
-      "Mega Jump",
-      "Level Devil",
-      "Smashing Bottles",
-      "Toss Office",
-      "Monkey Mart",
-      "Average Routine",
-      "Hide and Paint",
-      "Bed Wars",
-      "Adventure Capitalist",
-      "Hawaii Match",
-      "Little Troubles in Spooky Town",
-      "Sharpest Spear",
-      "Where's my red ball",
-      "Incremental Pain Profit",
-      "Singularity Inc.",
-      "Gridbound",
-      "Thank You Bus Driver",
-      "Hearts Before The Arrow",
-      "Path of the idle cultivator",
-      "Punchy Guy",
-      "IncreTop",
-      "Songs of Glimmerwick",
-      "SkillTeam (Amstrad CPC)",
-      "Frogs Aren't Fresh : Demo",
-      "Random Stuff Inc.",
-      "Blackstart",
-      "Freaky Clown Town Mystery",
-      "Going Up Rooftop",
-      "Tennis Bits",
-      "SCP - The Mystery Man (ARG)",
-      "Neon Pong",
-      "Sort The Samba"
-    ],
+    "verifiedNames": [],
     "caps": {
       "online": 999,
       "wiki": 999,
@@ -727,17 +485,17 @@
         "envName": "SERPAPI_API_KEY",
         "ok": true,
         "error": null,
-        "verified": 244,
+        "verified": 0,
         "channelVerified": {
-          "online": 218,
-          "wiki": 26,
+          "online": 0,
+          "wiki": 0,
           "pending": 0
         },
-        "errors": 1,
-        "quotaStopped": true
+        "errors": 0,
+        "quotaStopped": false
       }
     },
-    "ranAt": "2027-01-01T07:18:52.187Z"
+    "ranAt": "2027-01-02T06:39:41.118Z"
   },
   "serpApiConfiguredSlots": 1,
   "serpApiPoolUsage": {
@@ -745,21 +503,21 @@
     "configuredSlots": 1,
     "month": "2027-01",
     "monthUsed": 245,
-    "day": "2027-01-01",
-    "dayUsed": 245,
+    "day": "2027-01-02",
+    "dayUsed": 0,
     "monthlyLimit": 245,
     "dailyLimit": 245,
     "accounts": {
       "1": {
         "envName": "SERPAPI_API_KEY",
         "monthUsed": 245,
-        "dayUsed": 245,
+        "dayUsed": 0,
         "monthlyLimit": 245,
         "dailyLimit": 245,
         "updatedAt": "2027-01-01T07:18:49.353Z"
       }
     },
-    "updatedAt": "2027-01-01T07:18:52.238Z"
+    "updatedAt": "2027-01-02T06:39:41.168Z"
   },
   "searchApiConfigured": false,
   "searchApiTrendsUsage": {
@@ -792,16 +550,16 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 137,
+      "online": 143,
       "wiki": 76
     },
     "pendingByTier": {
-      "strong": 0,
+      "strong": 6,
       "secondary": 142,
       "strategic": 71
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2027-01-01T07:18:52.942Z"
+    "ranAt": "2027-01-02T06:39:41.834Z"
   }
 }
